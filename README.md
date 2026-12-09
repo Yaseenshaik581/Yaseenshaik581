@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="Shaik Yaseen - Cloud and IT Infrastructure Support" width="100%"></p>
+
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Yaseenshaik581&label=PROFILE%20VIEWS&color=8b6cff&style=flat)
