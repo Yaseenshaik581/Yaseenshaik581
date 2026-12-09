@@ -71,7 +71,7 @@ I'm a **Computer Engineer** and recent graduate who enjoys building and troubles
 | 💬 **AI Customer Support Chatbot** | Flask chatbot with TF-IDF and Logistic Regression: 90% intent accuracy (8 intents), 98.12% domain accuracy at a 0.55 threshold | Python, Flask, ML |
 | 🦾 **Robotic Hand Gripper (Computer Vision)** | Detects eggs, apples, spray bottles and medical beakers at about 85% accuracy to drive robotic sorting | Python, OpenCV, YOLOv5 |
 | 🚗 **Real-Time Vehicle Detection** | Detects and classifies vehicles from live video streams | Python, OpenCV, YOLOv8 |
-| 🌍 **[Portfolio](https://yaseenshaik581.github.io)** | My personal portfolio website with interactive architecture diagrams | HTML, CSS, JS |
+| 🌍 **[Portfolio](https://yaseenshaik581.github.io/portfolio/)** | My personal portfolio website with interactive architecture diagrams | HTML, CSS, JS |
 
 > 💡 **Tip:** Pin your 4 strongest repositories at the top of your GitHub profile so recruiters see them first.
 
@@ -117,7 +117,7 @@ I'm a **Computer Engineer** and recent graduate who enjoys building and troubles
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/yaseen-shaik-66654a2a5/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Yaseenshaik581@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-8B6CFF?style=for-the-badge&logoColor=white)](https://yaseenshaik581.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-8B6CFF?style=for-the-badge&logoColor=white)](https://yaseenshaik581.github.io/portfolio/)
 
 *Open to cloud support, IT infrastructure and data center roles.*
 
